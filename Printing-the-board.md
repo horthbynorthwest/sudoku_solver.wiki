@@ -1,4 +1,4 @@
-# Printing the board.
+# Printing the board
 
 This method takes a multidimensional array and prints out an easy to read and recognisable sudoku board.
 
